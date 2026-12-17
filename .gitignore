@@ -1,0 +1,10 @@
+# Runtime state and secrets: never commit.
+.env
+.env.*
+!.env.example
+notifications/notifications.txt
+notifications/messages.txt
+notifications/signed/
+venv/
+__pycache__/
+*.py[cod]

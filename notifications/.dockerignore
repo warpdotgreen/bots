@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+notifications.txt
+messages.txt
+signed/
+venv/
+__pycache__/
